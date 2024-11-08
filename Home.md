@@ -100,6 +100,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+For more details, please refer to the full [MIT License text](https://opensource.org/licenses/MIT).
 ## 📫 Get in Touch
 
 We love connecting with our community! Follow us on [GitHub](https://github.com/LifeTech) or reach out via our [Contact Page](https://github.com/jas-Henderson/LifeTech-Assignment-4/wiki/Home/CONTACT.md). Together, we can build a healthier future!
