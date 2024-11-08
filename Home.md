@@ -2,9 +2,9 @@ Here’s an updated, organized sample wiki page in markdown format that includes
 
 # 🌱 LifeTech: Empowering Health Through Technology 🌱
 
-## 📖 LifeTech: Bridging Technology and Biology for a Healthier World
+ 📖 LifeTech: Bridging Technology and Biology for a Healthier World
 
-### 📝 LifeTech is a forward-thinking software company dedicated to enhancing health and well-being through innovative solutions. By combining AI, machine learning, and big data analytics, LifeTech empowers individuals to take charge of their physical, mental, and environmental health. Our mission is to create accessible, data-driven tools that help people improve their quality of life.
+ 📝 LifeTech is a forward-thinking software company dedicated to enhancing health and well-being through innovative solutions. By combining AI, machine learning, and big data analytics, LifeTech empowers individuals to take charge of their physical, mental, and environmental health. Our mission is to create accessible, data-driven tools that help people improve their quality of life.
 
 ## 🧩 Project Overview
 
