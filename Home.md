@@ -1,16 +1,12 @@
 Here’s an updated, organized sample wiki page in markdown format that includes the requested sections for LifeTech.
 
-🌱 LifeTech: Empowering Health Through Technology 🌱
+# 🌱 LifeTech: Empowering Health Through Technology 🌱
 
-📖 Title
+## 📖 LifeTech: Bridging Technology and Biology for a Healthier World
 
-LifeTech: Bridging Technology and Biology for a Healthier World
+### 📝 LifeTech is a forward-thinking software company dedicated to enhancing health and well-being through innovative solutions. By combining AI, machine learning, and big data analytics, LifeTech empowers individuals to take charge of their physical, mental, and environmental health. Our mission is to create accessible, data-driven tools that help people improve their quality of life.
 
-📝 Description
-
-LifeTech is a forward-thinking software company dedicated to enhancing health and well-being through innovative solutions. By combining AI, machine learning, and big data analytics, LifeTech empowers individuals to take charge of their physical, mental, and environmental health. Our mission is to create accessible, data-driven tools that help people improve their quality of life.
-
-🧩 Project Overview
+## 🧩 Project Overview
 
 LifeTech’s product suite offers personalized wellness insights and actionable recommendations. Our applications leverage data from wearables, lifestyle habits, and environmental tracking to provide an all-encompassing approach to health:
 
@@ -20,7 +16,7 @@ LifeTech’s product suite offers personalized wellness insights and actionable 
 
 Our vision is to empower individuals globally to make health-conscious choices that positively impact both their lives and the environment 🌍.
 
-⚙️ Installation
+## ⚙️ Installation
 
 	1.	Clone the Repository:
 
@@ -44,7 +40,7 @@ npm start
 
 
 
-🚀 Usage
+## 🚀 Usage
 
 After installing and running the application, you can explore each product’s features:
 
@@ -54,7 +50,7 @@ After installing and running the application, you can explore each product’s f
 
 To ensure the best experience, please refer to our [User Guide](https://github.com/jas-Henderson/LifeTech-Assignment-4/wiki/Home/docs/UserGuide.md) for detailed instructions on each application.
 
-🌟 Features
+## 🌟 Features
 
 	•	Data Aggregation: Combine health data from various sources into a single, actionable dashboard.
 	•	AI-Driven Insights: Use predictive analytics to guide proactive health choices.
@@ -62,7 +58,7 @@ To ensure the best experience, please refer to our [User Guide](https://github.c
 	•	Environmental Tracking: Reduce your ecological footprint with personalized recommendations.
 	•	Community Support: Engage with a community of users and mental health professionals.
 
-👩‍💻 Contributing
+## 👩‍💻 Contributing
 
 LifeTech encourages contributions! Here’s how you can contribute:
 
@@ -74,19 +70,17 @@ LifeTech encourages contributions! Here’s how you can contribute:
 
 Review our [Contribution Guidelines](https://github.com/jas-Henderson/LifeTech-Assignment-4/wiki/Home/CONTRIBUTING.md) to get started!
 
-🏆 Credits
+## 🏆 Credits
 
 LifeTech’s mission is powered by a diverse and dedicated team. Special thanks to all contributors, as well as to the open-source community for their tools and libraries. Additionally, thanks to our beta testers and the wellness community for valuable feedback!
 
-📄 License
+## 📄 License
 
 This project is licensed under the MIT License. Feel free to use, modify, and distribute LifeTech’s code under the terms outlined below.
 
 MIT License 📜
 
-MIT License
-
-Copyright (c) [Year] LifeTech
+Copyright (c) [2024] LifeTech
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -106,6 +100,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-📫 Get in Touch
+## 📫 Get in Touch
 
 We love connecting with our community! Follow us on [GitHub](https://github.com/LifeTech) or reach out via our [Contact Page](https://github.com/jas-Henderson/LifeTech-Assignment-4/wiki/Home/CONTACT.md). Together, we can build a healthier future!
